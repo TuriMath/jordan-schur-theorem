@@ -2,3 +2,9 @@
 import Theorems.JordanSchur.A
 import Theorems.JordanSchur.B
 import Theorems.JordanSchur.Equiv
+import Theorems.JordanSchur.Lemmas.JS3Defs
+import Theorems.JordanSchur.Lemmas.JS3Norm
+import Theorems.JordanSchur.Lemmas.JS3Cover
+import Theorems.JordanSchur.Lemmas.JS3Eigen
+import Theorems.JordanSchur.Lemmas.JS3Blocks
+import Theorems.JordanSchur.Lemmas.JS3Main
