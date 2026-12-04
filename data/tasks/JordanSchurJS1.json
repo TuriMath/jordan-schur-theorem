@@ -1,0 +1,14 @@
+{
+  "slug": "JordanSchur/Lemmas/JS1",
+  "issue": "TuriMath/jordan-schur-theorem#3",
+  "tier": 3,
+  "source": "Tao, Jordan's theorem blog write-up; Breuillard, Jordan-Schur lecture notes",
+  "statement_provenance": "lemma",
+  "verdict": "proved",
+  "attempts": {"prove": 1},
+  "mathlib_lemmas": ["InnerProductSpace.Core.toNormedAddCommGroup", "InnerProductSpace.ofCore", "Fintype.sum_equiv", "norm_mul_le", "Matrix.mulVec_single_one"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Unitarization done by averaging the inner product (Σ_g <gx,gy>, i.e. P = Σ gᴴg) and taking an abstract inner product space, which avoids the matrix square root S = P^{1/2}; equivalent to conjugating by S. Commutator estimate: ABA⁻¹B⁻¹-1 = ((A-1)(B-1)-(B-1)(A-1))A⁻¹B⁻¹."
+}
