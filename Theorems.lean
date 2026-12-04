@@ -8,3 +8,4 @@ import Theorems.JordanSchur.Lemmas.JS3Cover
 import Theorems.JordanSchur.Lemmas.JS3Eigen
 import Theorems.JordanSchur.Lemmas.JS3Blocks
 import Theorems.JordanSchur.Lemmas.JS3Main
+import Theorems.JordanSchur.Lemmas.JS2
