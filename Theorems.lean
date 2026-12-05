@@ -10,3 +10,4 @@ import Theorems.JordanSchur.Lemmas.JS3Blocks
 import Theorems.JordanSchur.Lemmas.JS3Main
 import Theorems.JordanSchur.Lemmas.JS2
 import Theorems.JordanSchur.Lemmas.JS1
+import Theorems.JordanSchur.Proof
